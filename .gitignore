@@ -1,0 +1,5 @@
+dist
+node_modules
+scan-local.json
+*.tgz
+.leakscan-tmp/

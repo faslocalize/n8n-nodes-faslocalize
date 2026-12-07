@@ -1,0 +1,6 @@
+# package-lock.json only: third-party npm package names in the dev-only dependency tree of @n8n/node-cli (n8n's
+# required build tool) and n8n-core (used by the unit tests). They say nothing about how the FAS API works.
+# (Names are written with [x] classes so this file does not match itself.)
+^\s*"(node_modules/[^"]*)?(@anth[r]opic-ai/sdk|@langchain/open[a]i|open[a]i)": (\{|"[\^~*0-9][^"]*",?)$
+^\s*"resolved": "https://registry\.npmjs\.org/(@anth[r]opic-ai/sdk|@langchain/open[a]i|open[a]i)/-/[a-z0-9.-]+\.tgz",?$
+^\s*"open[a]i": "bin/cli"$

@@ -1,0 +1,65 @@
+{
+  "name": "FAS Localize: translate, then audit",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "6f1f6a7e-0000-4000-8000-000000000001",
+      "name": "When clicking 'Execute workflow'",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [0, 0]
+    },
+    {
+      "parameters": {
+        "resource": "translation",
+        "operation": "translate",
+        "sourceLang": "en",
+        "targetLang": "vi",
+        "inputMode": "text",
+        "text": "Your changes have been saved."
+      },
+      "id": "6f1f6a7e-0000-4000-8000-000000000002",
+      "name": "Translate",
+      "type": "n8n-nodes-faslocalize.fasLocalize",
+      "typeVersion": 1,
+      "position": [220, 0],
+      "credentials": {
+        "fasLocalizeApi": {
+          "id": "",
+          "name": "FAS Localize account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "quality",
+        "operation": "audit",
+        "sourceLang": "en",
+        "targetLang": "vi",
+        "inputMode": "pair",
+        "source": "={{ $json.source }}",
+        "translation": "={{ $json.translation }}"
+      },
+      "id": "6f1f6a7e-0000-4000-8000-000000000003",
+      "name": "Audit",
+      "type": "n8n-nodes-faslocalize.fasLocalize",
+      "typeVersion": 1,
+      "position": [440, 0],
+      "credentials": {
+        "fasLocalizeApi": {
+          "id": "",
+          "name": "FAS Localize account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When clicking 'Execute workflow'": {
+      "main": [[{ "node": "Translate", "type": "main", "index": 0 }]]
+    },
+    "Translate": {
+      "main": [[{ "node": "Audit", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": {}
+}

@@ -1,0 +1,66 @@
+{
+  "name": "n8n-nodes-faslocalize",
+  "version": "0.1.0",
+  "description": "n8n node for the FAS Vietnamese API: translate into Vietnamese, audit and score translations, run translation jobs, use a translation memory and check usage.",
+  "license": "MIT",
+  "homepage": "https://faslocalize.com/developers",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "vietnamese",
+    "translation",
+    "localization",
+    "translation-qa",
+    "faslocalize"
+  ],
+  "author": {
+    "name": "FAS Localize",
+    "email": "business@faslocalize.com"
+  },
+  "bugs": {
+    "url": "https://github.com/faslocalize/n8n-nodes-faslocalize/issues",
+    "email": "business@faslocalize.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/faslocalize/n8n-nodes-faslocalize.git"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "build:watch": "tsc --watch",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease",
+    "test": "node --test --test-concurrency=1 test/static.test.cjs test/node.test.cjs",
+    "test:live": "node test/live-smoke.cjs",
+    "scan": "npx --yes @n8n/scan-community-package@1.5.0 . --output scan-local.json",
+    "leak-scan": "node scripts/leak-scan.mjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/FasLocalizeApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/FasLocalize/FasLocalize.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "1.4.3",
+    "eslint": "9.39.4",
+    "n8n-core": "3.4.3",
+    "n8n-workflow": "3.4.2",
+    "prettier": "3.8.3",
+    "release-it": "20.2.0",
+    "typescript": "5.9.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
