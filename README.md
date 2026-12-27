@@ -40,7 +40,7 @@ and install the package `n8n-nodes-faslocalize`.
 
 ## Credentials
 
-1. Get an API key at https://faslocalize.com/developers/signup. The Free key works for Quality > Audit and
+1. Get an API key at https://faslocalize.com/signup. The Free key works for Quality > Audit and
    Account > Get Usage; the other operations need a paid plan.
 2. In n8n, open **Credentials > Add credential**, choose **FAS Localize API** and paste the key. Keys look like
    `vl_live_` (or `vl_test_`) followed by 32 letters and digits.
@@ -53,7 +53,7 @@ spend your plan's allowance.
 
 | Resource | Operation | API call | What it does |
 |---|---|---|---|
-| Translation | Translate | `POST /v1/translate` | Translates up to 20 segments (30,000 characters) and waits for the result. |
+| Translation | Translate | `POST /v1/translate` | Translates up to 20 segments (6,000 characters) and waits for the result. Every translation is checked before it comes back, so allow a minute or more for a few thousand characters. |
 | Job | Create | `POST /v1/jobs` | Starts a translation job for up to 2,000 segments and returns a job ID. |
 | Job | Get | `GET /v1/jobs/{id}` | Returns the job's status and, when it has finished, the translations. |
 | Job | Cancel | `DELETE /v1/jobs/{id}` | Stops a job. Finished parts are kept and the rest is refunded. |
@@ -164,11 +164,11 @@ Privacy: https://faslocalize.com/privacy#api. Terms: https://faslocalize.com/ter
 
 ## Plans and limits
 
-Plans and prices: https://faslocalize.com/developers#plans. The Free plan has 5,000 words a month and covers the
+Plans and prices: https://faslocalize.com/pricing. The Free plan has 5,000 words a month and covers the
 rule audit (no AI model calls). Translation, jobs, scoring and the translation memory need a paid plan. The API
 meters characters; a word is about 6 characters.
 
-Limits per request, checked by the node before sending: Translate 20 segments and 30,000 characters; Job 2,000
+Limits per request: Translate 20 segments and 6,000 characters; Job 2,000
 segments; Audit 500 segments; Score 100 items; Translation Memory Search 100 texts; Create or Update 500 entries.
 
 ## Compatibility
@@ -195,7 +195,7 @@ Releases are published from GitHub Actions with npm provenance; see `docs/publis
 
 - Email: business@faslocalize.com
 - Issues: https://github.com/faslocalize/n8n-nodes-faslocalize/issues
-- API documentation: https://faslocalize.com/developers
+- API documentation: https://faslocalize.com/docs
 
 ## Version history
 

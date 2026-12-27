@@ -4,7 +4,7 @@
 
 Email **business@faslocalize.com** with "Security: n8n-nodes-faslocalize" in the subject. Please include the
 version, what you did and what happened. Do not include a real API key; if a key may have leaked, revoke it at
-https://faslocalize.com/developers first.
+https://faslocalize.com/console/keys first.
 
 We reply by email and keep you informed until the problem is fixed. Please give us a reasonable time
 to fix a problem before you publish it.
