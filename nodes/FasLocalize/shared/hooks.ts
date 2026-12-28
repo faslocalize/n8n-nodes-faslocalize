@@ -463,7 +463,7 @@ export function apiError(
 		hint = `Add a top-up or change plan: ${PLANS_URL}`;
 	} else if (status === 403) {
 		message = apiMessage ?? 'Your API key cannot use this operation';
-		hint = `The Free plan includes Quality > Audit and Account > Get Usage. Translation, jobs, scoring and the translation memory need a paid plan: ${PLANS_URL}`;
+		hint = `The Free plan includes Quality > Audit and Account > Get Usage. Translation and jobs need prepaid words or a monthly plan; scoring and the translation memory need a monthly plan: ${PLANS_URL}`;
 	} else if (status === 409) {
 		message = apiMessage ?? 'The request conflicts with another one';
 		hint =
