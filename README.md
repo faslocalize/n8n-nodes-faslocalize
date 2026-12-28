@@ -41,7 +41,8 @@ and install the package `n8n-nodes-faslocalize`.
 ## Credentials
 
 1. Get an API key at https://faslocalize.com/signup. The Free key works for Quality > Audit and
-   Account > Get Usage; the other operations need a paid plan.
+   Account > Get Usage. Translation and jobs need prepaid words or a monthly plan; scoring and the translation memory
+   need a monthly plan.
 2. In n8n, open **Credentials > Add credential**, choose **FAS Localize API** and paste the key. Keys look like
    `vl_live_` (or `vl_test_`) followed by 32 letters and digits.
 3. Save. n8n tests the key with `GET https://api.faslocalize.com/v1/usage`, which only reads your usage.
@@ -165,7 +166,8 @@ Privacy: https://faslocalize.com/privacy#api. Terms: https://faslocalize.com/ter
 ## Plans and limits
 
 Plans and prices: https://faslocalize.com/pricing. The Free plan has 5,000 words a month and covers the
-rule audit (no AI model calls). Translation, jobs, scoring and the translation memory need a paid plan. The API
+rule audit (no AI model calls). Translation and jobs need prepaid words ($10 for 10,000 words, no monthly plan) or a
+monthly plan (from $49 for 75,000 words); scoring and the translation memory need a monthly plan. The API
 meters characters; a word is about 6 characters.
 
 Limits per request: Translate 20 segments and 6,000 characters; Job 2,000
