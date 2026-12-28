@@ -2,14 +2,14 @@
 // ever be sent to api.faslocalize.com.
 export const BASE_URL = 'https://api.faslocalize.com';
 
-export const PACKAGE_VERSION = '0.1.0';
+export const PACKAGE_VERSION = '0.1.1';
 export const USER_AGENT = `faslocalize-n8n/${PACKAGE_VERSION}`;
 
-export const PLANS_URL = 'https://faslocalize.com/developers#plans';
+export const PLANS_URL = 'https://faslocalize.com/console/billing';
 
 export const LIMITS = {
 	translateSegments: 20,
-	translateChars: 30000,
+	translateChars: 6000,
 	jobSegments: 2000,
 	auditSegments: 500,
 	scoreItems: 100,

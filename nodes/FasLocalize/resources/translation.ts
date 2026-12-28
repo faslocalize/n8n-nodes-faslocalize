@@ -131,7 +131,7 @@ export const translationDescription: INodeProperties[] = [
 				name: 'Translate',
 				value: 'translate',
 				action: 'Translate text',
-				description: 'Translate up to 20 segments (30,000 characters) and wait for the result',
+				description: 'Translate up to 20 segments (6,000 characters) and wait for the checked result, which can take a minute or more',
 				routing: {
 					request: { method: 'POST', url: '/v1/translate' },
 					send: { preSend: build('translate') },

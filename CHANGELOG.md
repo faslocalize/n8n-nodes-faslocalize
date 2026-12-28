@@ -2,6 +2,11 @@
 
 All notable changes to this package are listed here. Versions follow [semantic versioning](https://semver.org/).
 
+## 0.1.1 - 2026-12-28
+
+- Translation > Translate follows the API release of December 2026: every request is checked like a job before it is
+  answered, so an answer can take a minute or more, and one request takes up to 20 segments and 6,000 characters (30,000 before). Longer text goes to Job > Create.
+
 ## 0.1.0 - 2026-12-06
 
 First release.

@@ -62,7 +62,7 @@ async function checkApiKey(ctx: IExecuteSingleFunctions): Promise<void> {
 			'The FAS API key in the credential is not in the expected format',
 			{
 				description:
-					'Keys start with vl_live_ or vl_test_ followed by 32 letters and digits. Copy the key again from https://faslocalize.com/developers.',
+					'Keys start with vl_live_ or vl_test_ followed by 32 letters and digits. Copy the key again from https://faslocalize.com/console/keys.',
 				itemIndex: ctx.getItemIndex(),
 			},
 		);
@@ -457,7 +457,7 @@ export function apiError(
 	if (status === 401) {
 		message = 'The FAS API key was rejected';
 		hint =
-			'Check the API key in the FAS Localize credential, or create a new key at https://faslocalize.com/developers.';
+			'Check the API key in the FAS Localize credential, or create a new key at https://faslocalize.com/signup.';
 	} else if (status === 402 || code === 'quota_exceeded') {
 		message = apiMessage ?? 'Your FAS plan has no characters left for this period';
 		hint = `Add a top-up or change plan: ${PLANS_URL}`;
@@ -471,7 +471,7 @@ export function apiError(
 	} else if (status === 413) {
 		message = apiMessage ?? 'The request is too large';
 		hint =
-			'Send fewer segments per item (Translate: 20 segments and 30,000 characters; Job: 2,000 segments; Audit: 500 segments).';
+			'Send fewer segments per item (Translate: 20 segments and 6,000 characters; Job: 2,000 segments; Audit: 500 segments).';
 	} else if (status === 429) {
 		message = apiMessage ?? 'Too many requests';
 		hint = retryAfter

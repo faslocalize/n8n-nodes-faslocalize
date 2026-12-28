@@ -28,7 +28,7 @@ export class FasLocalizeApi implements ICredentialType {
 			default: '',
 			placeholder: 'vl_live_...',
 			description:
-				'Your FAS Vietnamese API key. Create one at https://faslocalize.com/developers/signup.',
+				'Your FAS Vietnamese API key. Create one at https://faslocalize.com/signup.',
 		},
 	];
 

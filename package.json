@@ -1,6 +1,6 @@
 {
     "name":  "n8n-nodes-faslocalize",
-    "version":  "0.1.0",
+    "version":  "0.1.1",
     "description":  "n8n node for the FAS Vietnamese API: translate into Vietnamese, audit and score translations, run translation jobs, use a translation memory and check usage.",
     "license":  "MIT",
     "homepage":  "https://faslocalize.com/integrations",

@@ -170,7 +170,7 @@ rule audit (no AI model calls). Translation and jobs need prepaid words ($10 for
 monthly plan (from $49 for 75,000 words); scoring and the translation memory need a monthly plan. The API
 meters characters; a word is about 6 characters.
 
-Limits per request: Translate 20 segments and 6,000 characters; Job 2,000
+Limits per request, checked by the node before sending: Translate 20 segments and 6,000 characters; Job 2,000
 segments; Audit 500 segments; Score 100 items; Translation Memory Search 100 texts; Create or Update 500 entries.
 
 ## Compatibility
