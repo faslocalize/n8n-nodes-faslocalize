@@ -2,7 +2,7 @@
 // ever be sent to api.faslocalize.com.
 export const BASE_URL = 'https://api.faslocalize.com';
 
-export const PACKAGE_VERSION = '0.1.1';
+export const PACKAGE_VERSION = '0.1.2';
 export const USER_AGENT = `faslocalize-n8n/${PACKAGE_VERSION}`;
 
 export const PLANS_URL = 'https://faslocalize.com/console/billing';

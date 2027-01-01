@@ -1,6 +1,6 @@
 import type { INodeProperties, INodePropertyOptions } from 'n8n-workflow';
 
-import { PROFILE_IDS, STYLE_ADDRESS, STYLE_REGION, STYLE_REGISTER } from '../shared/constants';
+import { BASE_URL, PROFILE_IDS, STYLE_ADDRESS, STYLE_REGION, STYLE_REGISTER } from '../shared/constants';
 import { languageOptions } from '../shared/hooks';
 
 export type Show = { resource: string[]; operation: string[] };
@@ -17,7 +17,8 @@ export function sourceLang(s: Show, required = true): INodeProperties {
 		typeOptions: {
 			loadOptions: {
 				routing: {
-					request: { method: 'GET', url: '/v1/languages' },
+					// n8n drops requestDefaults from list lookups when the node is used as an AI tool.
+					request: { method: 'GET', baseURL: BASE_URL, url: '/v1/languages' },
 					output: { postReceive: languageOptions('source') },
 				},
 			},
@@ -38,7 +39,8 @@ export function targetLang(s: Show): INodeProperties {
 		typeOptions: {
 			loadOptions: {
 				routing: {
-					request: { method: 'GET', url: '/v1/targets' },
+					// n8n drops requestDefaults from list lookups when the node is used as an AI tool.
+					request: { method: 'GET', baseURL: BASE_URL, url: '/v1/targets' },
 					output: { postReceive: languageOptions('target') },
 				},
 			},

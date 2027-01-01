@@ -2,6 +2,10 @@
 
 All notable changes to this package are listed here. Versions follow [semantic versioning](https://semver.org/).
 
+## 0.1.2 - 2027-01-01
+
+- The source and target language lists now load when the node is used as a tool of an AI agent.
+
 ## 0.1.1 - 2026-12-28
 
 - Translation > Translate follows the API release of December 2026: every request is checked like a job before it is
